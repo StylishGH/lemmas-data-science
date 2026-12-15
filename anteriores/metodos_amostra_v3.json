@@ -1,0 +1,116 @@
+[
+  {
+    "id": 12153,
+    "principal": [
+      "Geometric identity for sum of squared distances"
+    ],
+    "auxiliares": [
+      "Volume of a sphere"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 21203,
+    "principal": [
+      "Princípio da Casa dos Pombos"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 15482,
+    "principal": [
+      "isosceles_triangle_properties"
+    ],
+    "auxiliares": [
+      "cyclic_quadrilateral_properties"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 12246,
+    "principal": [
+      "Nesbitt's Inequality"
+    ],
+    "auxiliares": [
+      "AM-GM Inequality"
+    ],
+    "verificada": false
+  },
+  {
+    "id": 19680,
+    "principal": [
+      "geometria de números"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 17203,
+    "principal": [
+      "análise de paridade"
+    ],
+    "auxiliares": [
+      "análise módulo 3",
+      "contagem de elementos",
+      "propriedades de grafos bipartidos"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 6427,
+    "principal": [
+      "Symmetry and Reflection"
+    ],
+    "auxiliares": [
+      "Cyclic Quadrilaterals"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 13567,
+    "principal": [
+      "Radical Axis Theorem"
+    ],
+    "auxiliares": [
+      "Symmetry in Equilateral Triangles"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 10337,
+    "principal": [
+      "fórmula para soma de coeficientes de expoentes ímpares"
+    ],
+    "auxiliares": [
+      "substituição de variáveis"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 22748,
+    "principal": [
+      "Hölder's Inequality"
+    ],
+    "auxiliares": [
+      "AM-GM Inequality"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 17694,
+    "principal": [
+      "vector analysis"
+    ],
+    "auxiliares": [
+      "dot product formula"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 4649,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  }
+]

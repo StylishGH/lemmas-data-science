@@ -1,0 +1,114 @@
+[
+  {
+    "id": 23167,
+    "principal": [
+      "LEMA-1796"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23110,
+    "principal": [
+      "LEMA-1792"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 54,
+    "principal": [
+      "LEMA-1767"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23162,
+    "principal": [
+      "LEMA-2761"
+    ],
+    "auxiliares": [
+      "LEMA-2763"
+    ],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23246,
+    "principal": [
+      "LEMA-1810"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23124,
+    "principal": [
+      "LEMA-1794"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23179,
+    "principal": [
+      "LEMA-1762"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 64,
+    "principal": [
+      "LEMA-1802"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23019,
+    "principal": [
+      "LEMA-2738"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23003,
+    "principal": [
+      "LEMA-2713"
+    ],
+    "auxiliares": [
+      "LEMA-2711"
+    ],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23036,
+    "principal": [
+      "LEMA-2740"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 4104,
+    "principal": [
+      "LEMA-2360"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  }
+]

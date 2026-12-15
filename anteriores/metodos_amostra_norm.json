@@ -1,0 +1,117 @@
+[
+ {
+  "id": 12153,
+  "principal": [
+   "identidade-soma-quadrados"
+  ],
+  "auxiliares": [
+   "volume-esfera"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 21203,
+  "principal": [
+   "casa-dos-pombos"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 15482,
+  "principal": [
+   "propriedades-triangulo-isosceles"
+  ],
+  "auxiliares": [
+   "quadrilateros-ciclicos"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 12246,
+  "principal": [
+   "desigualdade-nesbitt"
+  ],
+  "auxiliares": [
+   "desigualdade-am-gm"
+  ],
+  "verificada": false
+ },
+ {
+  "id": 19680,
+  "principal": [
+   "geometria-dos-numeros"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 17203,
+  "principal": [
+   "paridade"
+  ],
+  "auxiliares": [
+   "modulo-3",
+   "contagem-elementos",
+   "grafos-bipartidos"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 6427,
+  "principal": [
+   "simetria-reflexao"
+  ],
+  "auxiliares": [
+   "quadrilateros-ciclicos"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 13567,
+  "principal": [
+   "teorema-eixo-radical"
+  ],
+  "auxiliares": [
+   "simetria-triangulos-equilateros",
+   "teorema-ceva"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 10337,
+  "principal": [
+   "formula-soma-coeficientes-expoentes-impares"
+  ],
+  "auxiliares": [
+   "substituicao-variaveis"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 22748,
+  "principal": [
+   "desigualdade-holder"
+  ],
+  "auxiliares": [
+   "desigualdade-am-gm"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 17694,
+  "principal": [
+   "analise-vetorial"
+  ],
+  "auxiliares": [
+   "formula-produto-escalar"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 4649,
+  "principal": [],
+  "auxiliares": [],
+  "verificada": false
+ }
+]

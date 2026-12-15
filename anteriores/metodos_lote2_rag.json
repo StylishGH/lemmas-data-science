@@ -1,0 +1,120 @@
+[
+  {
+    "id": 23167,
+    "principal": [
+      "LEMA-1796"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23110,
+    "principal": [],
+    "auxiliares": [],
+    "novo_lema": {
+      "titulo": "Verificação de Ponto na Superfície",
+      "formula": "f(x, y) = \\sqrt{12 - 3x^2 - 3y^2}, P(2, 1, \\sqrt{6}) n\\~ao pertence \\`a superf\\'icie"
+    },
+    "verificada": true
+  },
+  {
+    "id": 54,
+    "principal": [
+      "LEMA-1767"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23162,
+    "principal": [
+      "LEMA-1793"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23246,
+    "principal": [
+      "LEMA-1810"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23124,
+    "principal": [
+      "LEMA-1794"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23179,
+    "principal": [
+      "LEMA-1762"
+    ],
+    "auxiliares": [],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 64,
+    "principal": [
+      "LEMA-1802"
+    ],
+    "auxiliares": [
+      "LEMA-1801"
+    ],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23019,
+    "principal": [],
+    "auxiliares": [],
+    "novo_lema": {
+      "titulo": "Verificação de subespaço vetorial",
+      "formula": "Um subconjunto é um subespaço vetorial se for fechado sob adição, fechado sob multiplicação por escalar e contiver o vetor nulo."
+    },
+    "verificada": true
+  },
+  {
+    "id": 23003,
+    "principal": [
+      "LEMA-1972"
+    ],
+    "auxiliares": [
+      "LEMA-2713",
+      "LEMA-2712"
+    ],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 23036,
+    "principal": [
+      "LEMA-2740"
+    ],
+    "auxiliares": [
+      "LEMA-2708"
+    ],
+    "novo_lema": null,
+    "verificada": true
+  },
+  {
+    "id": 4104,
+    "principal": [],
+    "auxiliares": [],
+    "novo_lema": {
+      "titulo": "Similaridade através de Angulação",
+      "formula": "Se correspondentes ângulos de dois triângulos são iguais, então os triângulos são semelhantes (criterio AA)."
+    },
+    "verificada": true
+  }
+]

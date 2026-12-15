@@ -1,0 +1,2744 @@
+[
+ {
+  "id": 12153,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "identidade-soma-quadrados",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-2575",
+      "titulo": "Álgebra: Quadrado da soma de três termos",
+      "materia": "Álgebra",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "volume-esfera",
+    "codigo": "LEMA-2337",
+    "titulo": "Fórmula de Geometria: Volume da esfera",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ]
+ },
+ {
+  "id": 21203,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "casa-dos-pombos",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-0456",
+      "titulo": "Princípio da Casa dos Pombos Generalizado (Dirichlet)",
+      "materia": "Probabilidade e Combinatória",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0466",
+      "titulo": "Princípio da Casa dos Pombos",
+      "materia": "Probabilidade e Combinatória",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0467",
+      "titulo": "Princípio da Casa dos Pombos (Generalizado)",
+      "materia": "Probabilidade e Combinatória",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0482",
+      "titulo": "Princípio da Casa dos Pombos (Dirichlet) na Forma Generalizada",
+      "materia": "Probabilidade e Combinatória",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 15482,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "propriedades-triangulo-isosceles",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "quadrilateros-ciclicos",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-0005",
+      "titulo": "Teorema de Ptolomeu para Quadriláteros Cíclicos",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0016",
+      "titulo": "Fórmula de Brahmagupta para Área de Quadriláteros Cíclicos",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0082",
+      "titulo": "Fórmula de Brahmagupta para Área de Quadrilátero Cíclico",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 12246,
+  "grupo": "piloto",
+  "verificada": false,
+  "principal": [
+   {
+    "slug": "desigualdade-nesbitt",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "desigualdade-am-gm",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 19680,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "geometria-dos-numeros",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-0874",
+      "titulo": "Desigualdade Triangular para Números Complexos",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1556",
+      "titulo": "Rotação de Vetores e Triângulo Equilátero no Plano de Argand-Gauss",
+      "materia": "Polinômios e Complexos",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 17203,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "paridade",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-0479",
+      "titulo": "Filtro de Paridade no Binômio de Newton (Raízes da Unidade)",
+      "materia": "Probabilidade e Combinatória",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "modulo-3",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1248",
+      "titulo": "Restos de Quadrados Perfeitos Módulo 3, 4 e 8",
+      "materia": "Teoria dos Números",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2624",
+      "titulo": "Critério de divisibilidade por 3",
+      "materia": "Teoria dos Números",
+      "origem": "proposto"
+     },
+     {
+      "codigo": "LEMA-2642",
+      "titulo": "Teorema de Fermat-Euler para o primo 3",
+      "materia": "Teoria dos Números",
+      "origem": "proposto"
+     }
+    ]
+   },
+   {
+    "slug": "contagem-elementos",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-0453",
+      "titulo": "Princípio da Inclusão-Exclusão (PIE)",
+      "materia": "Probabilidade e Combinatória",
+      "origem": "banco"
+     }
+    ]
+   },
+   {
+    "slug": "grafos-bipartidos",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 6427,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "simetria-reflexao",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "quadrilateros-ciclicos",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-0005",
+      "titulo": "Teorema de Ptolomeu para Quadriláteros Cíclicos",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0016",
+      "titulo": "Fórmula de Brahmagupta para Área de Quadriláteros Cíclicos",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0082",
+      "titulo": "Fórmula de Brahmagupta para Área de Quadrilátero Cíclico",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 13567,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "teorema-eixo-radical",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "simetria-triangulos-equilateros",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   },
+   {
+    "slug": "teorema-ceva",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-0003",
+      "titulo": "Teorema de Ceva para Cevianas Concorrentes",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0004",
+      "titulo": "Teorema de Ceva Trigonométrico",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0022",
+      "titulo": "Teorema de Ceva",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0039",
+      "titulo": "Teorema de Ceva (Concorrência de Três Cevianas)",
+      "materia": "Geometria Plana",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 10337,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "formula-soma-coeficientes-expoentes-impares",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "substituicao-variaveis",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 22748,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "desigualdade-holder",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "desigualdade-am-gm",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 17694,
+  "grupo": "piloto",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "analise-vetorial",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "formula-produto-escalar",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 4649,
+  "grupo": "piloto",
+  "verificada": false,
+  "principal": [],
+  "auxiliares": []
+ },
+ {
+  "id": 23005,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "calculo-de-determinante",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1962",
+      "titulo": "Traço e Determinante Expressos por Autovalores",
+      "materia": "Álgebra Linear",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "multiplicacao-de-matrizes",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23008,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "triangularizacao",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "operacoes-elementares-linha",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23012,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "calculo-de-determinante",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1962",
+      "titulo": "Traço e Determinante Expressos por Autovalores",
+      "materia": "Álgebra Linear",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "sistema-linear",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "sem-candidato",
+    "obs": "candidato léxico único LEMA-2821 (Sistema linear 2x2, Cramer) rejeitado na auditoria: q23012 e q23032 resolvem sistemas gerais por eliminação, e q23169 é 2x2 mas não usa Cramer."
+   },
+   {
+    "slug": "metodo-de-eliminacao",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23014,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "verificacao-fechamento-adicao",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "verificacao-fechamento-multiplicacao-escalar",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   },
+   {
+    "slug": "verificacao-existencia-vetor-nulo",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23015,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "verificacao-fechamento-adicao",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "verificacao-fechamento-multiplicacao-escalar",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   },
+   {
+    "slug": "verificacao-existencia-vetor-nulo",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23025,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "verificacao-fechamento-adicao",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   },
+   {
+    "slug": "verificacao-fechamento-multiplicacao-escalar",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23027,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "conjunto-gerador",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "independencia-linear",
+    "codigo": "LEMA-2738",
+    "titulo": "Álgebra Linear: Independência linear (definição)",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ]
+ },
+ {
+  "id": 23032,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "sistema-linear",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "sem-candidato",
+    "obs": "candidato léxico único LEMA-2821 (Sistema linear 2x2, Cramer) rejeitado na auditoria: q23012 e q23032 resolvem sistemas gerais por eliminação, e q23169 é 2x2 mas não usa Cramer."
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23033,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "formula-projecao-ortogonal",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "produto-escalar",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1776",
+      "titulo": "Identidade de Lagrange para Produto Vetorial e Escalar",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1811",
+      "titulo": "Regra do Produto para o Divergente (Campo Escalar vezes Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2734",
+      "titulo": "Álgebra Linear: Produto escalar e ângulo",
+      "materia": "Álgebra Linear",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23037,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "expressao-vetores-base-combinacoes-lineares",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "construcao-matriz-mudanca-base",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23048,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "parametrizacao-de-curvas",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1814",
+      "titulo": "Teorema Fundamental para Integrais de Linha",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23052,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "continuidade-funcoes-vetoriais",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "limite-de-funcoes",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-2746",
+      "titulo": "Cálculo: Composição de funções",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23053,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "parametrizacao-de-curvas",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1814",
+      "titulo": "Teorema Fundamental para Integrais de Linha",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "calculo-vetores-tangentes",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   },
+   {
+    "slug": "comprimento-de-curvas",
+    "codigo": "LEMA-1784",
+    "titulo": "Comprimento de Arco de Curva Parametrizada",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ]
+ },
+ {
+  "id": 23057,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "derivacao-funcoes-vetoriais",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "regra-do-produto",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1811",
+      "titulo": "Regra do Produto para o Divergente (Campo Escalar vezes Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2514",
+      "titulo": "Probabilidade: Regra do produto para esperança condicional",
+      "materia": "Probabilidade e Combinatória",
+      "origem": "proposto"
+     },
+     {
+      "codigo": "LEMA-2762",
+      "titulo": "Cálculo: Regra do produto",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23059,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "diferenciacao",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "comparacao-de-vetores",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23063,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "dominio-funcoes-raiz-quadrada",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "dominio-funcoes-logaritmo",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   },
+   {
+    "slug": "combinacao-de-restricoes",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23066,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "substituicao-variaveis",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23067,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "dominio-funcoes-raiz-quadrada",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "dominio-funcoes-logaritmo",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   },
+   {
+    "slug": "desigualdades-com-raiz-quadrada",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   },
+   {
+    "slug": "geometria-no-plano",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-2619",
+      "titulo": "Geometria Analítica: Equação do plano",
+      "materia": "Geometria Analítica",
+      "origem": "proposto"
+     },
+     {
+      "codigo": "LEMA-2621",
+      "titulo": "Geometria Analítica: Distância entre planos paralelos",
+      "materia": "Geometria Analítica",
+      "origem": "proposto"
+     },
+     {
+      "codigo": "LEMA-2622",
+      "titulo": "Geometria Analítica: Vetor normal ao plano",
+      "materia": "Geometria Analítica",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23069,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "analise-de-expressoes",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23073,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "substituicao-variaveis",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23075,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "limite-ao-longo-de-caminhos",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "desigualdade-e-estimativa-de-limites",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23084,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "regra-da-cadeia",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1793",
+      "titulo": "Regra da Cadeia Multivariável (Forma Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2761",
+      "titulo": "Cálculo: Regra da cadeia",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "derivadas-parciais",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1791",
+      "titulo": "Teorema de Clairaut-Schwarz (Simetria das Derivadas Mistas)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1795",
+      "titulo": "Teorema de Euler para Funções Homogêneas",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   },
+   {
+    "slug": "derivadas-parciais-segunda-ordem",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1791",
+      "titulo": "Teorema de Clairaut-Schwarz (Simetria das Derivadas Mistas)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23087,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "definicao-derivada-parcial",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "derivada-funcao-modular",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23089,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "regra-derivada-integral-limites-variaveis",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "derivadas-parciais",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1791",
+      "titulo": "Teorema de Clairaut-Schwarz (Simetria das Derivadas Mistas)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1795",
+      "titulo": "Teorema de Euler para Funções Homogêneas",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23092,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "definicao-diferenciabilidade",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "calculo-de-limites",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1771",
+      "titulo": "Limites Fundamentais (Trigonométrico e Exponencial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1830",
+      "titulo": "Regra de Leibniz (Derivação de Integral com Limites Variáveis)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2775",
+      "titulo": "Cálculo: Teorema fundamental do cálculo (1ª parte)",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     },
+     {
+      "codigo": "LEMA-2776",
+      "titulo": "Cálculo: Teorema fundamental do cálculo (2ª parte)",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23100,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "limite-ao-longo-de-caminhos",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23101,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "multiplicadores-de-lagrange",
+    "codigo": "LEMA-1767",
+    "titulo": "Método dos Multiplicadores de Lagrange",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "otimizacao-com-restricao",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1767",
+      "titulo": "Método dos Multiplicadores de Lagrange",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23111,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "equacao-plano-tangente",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1785",
+      "titulo": "Triedro de Frenet-Serret (Tangente, Normal Principal e Binormal)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1792",
+      "titulo": "Plano Tangente e Aproximação Linear (Diferencial Total)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "produto-escalar",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1776",
+      "titulo": "Identidade de Lagrange para Produto Vetorial e Escalar",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1811",
+      "titulo": "Regra do Produto para o Divergente (Campo Escalar vezes Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2734",
+      "titulo": "Álgebra Linear: Produto escalar e ângulo",
+      "materia": "Álgebra Linear",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23115,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "equacao-plano-tangente",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1785",
+      "titulo": "Triedro de Frenet-Serret (Tangente, Normal Principal e Binormal)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1792",
+      "titulo": "Plano Tangente e Aproximação Linear (Diferencial Total)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23116,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "regra-da-cadeia",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1793",
+      "titulo": "Regra da Cadeia Multivariável (Forma Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2761",
+      "titulo": "Cálculo: Regra da cadeia",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "derivadas-parciais",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1791",
+      "titulo": "Teorema de Clairaut-Schwarz (Simetria das Derivadas Mistas)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1795",
+      "titulo": "Teorema de Euler para Funções Homogêneas",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23130,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "derivacao-implicita",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "sem-candidato",
+    "obs": "LEMA-2765 (Derivação implícita, círculo) rejeitado na auditoria: q23130 define z implicitamente por 2xz^3-3yz^2+x^2y^2+4z=0, não é círculo."
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "equacao-plano-tangente",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1785",
+      "titulo": "Triedro de Frenet-Serret (Tangente, Normal Principal e Binormal)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1792",
+      "titulo": "Plano Tangente e Aproximação Linear (Diferencial Total)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23138,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "intersecao-superficies",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "sem-candidato",
+    "obs": "LEMA-1798 (Reta tangente à interseção) rejeitado na auditoria: q23138 parametriza a curva de interseção das esferas e calcula o comprimento, não a reta tangente."
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "parametrizacao-de-curvas",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1814",
+      "titulo": "Teorema Fundamental para Integrais de Linha",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   },
+   {
+    "slug": "comprimento-de-curvas",
+    "codigo": "LEMA-1784",
+    "titulo": "Comprimento de Arco de Curva Parametrizada",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ]
+ },
+ {
+  "id": 23142,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "dominio-funcoes-restricoes",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "analise-de-desigualdades",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-2017",
+      "titulo": "Desigualdade de Blundon",
+      "materia": "Geometria Plana",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23144,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "limite-funcoes-varias-variaveis",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "continuidade-funcoes-varias-variaveis",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23146,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "calculo-de-limites",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1771",
+      "titulo": "Limites Fundamentais (Trigonométrico e Exponencial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1830",
+      "titulo": "Regra de Leibniz (Derivação de Integral com Limites Variáveis)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2775",
+      "titulo": "Cálculo: Teorema fundamental do cálculo (1ª parte)",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     },
+     {
+      "codigo": "LEMA-2776",
+      "titulo": "Cálculo: Teorema fundamental do cálculo (2ª parte)",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "substituicao-direta",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23153,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "regra-do-produto",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1811",
+      "titulo": "Regra do Produto para o Divergente (Campo Escalar vezes Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2514",
+      "titulo": "Probabilidade: Regra do produto para esperança condicional",
+      "materia": "Probabilidade e Combinatória",
+      "origem": "proposto"
+     },
+     {
+      "codigo": "LEMA-2762",
+      "titulo": "Cálculo: Regra do produto",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "regra-da-cadeia",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1793",
+      "titulo": "Regra da Cadeia Multivariável (Forma Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2761",
+      "titulo": "Cálculo: Regra da cadeia",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     }
+    ]
+   },
+   {
+    "slug": "definicao-derivada-parcial",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   },
+   {
+    "slug": "limite-verificar-diferenciabilidade",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23158,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "diferencial-total",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "derivadas-parciais",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1791",
+      "titulo": "Teorema de Clairaut-Schwarz (Simetria das Derivadas Mistas)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1795",
+      "titulo": "Teorema de Euler para Funções Homogêneas",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23166,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "gradiente",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1770",
+      "titulo": "Convergência do Gradiente Descendente e L-Suavidade",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1797",
+      "titulo": "Ortogonalidade do Gradiente às Curvas e Superfícies de Nível",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1808",
+      "titulo": "Anulamento do Rotacional do Gradiente (Campos Irrotacionais)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "produto-escalar",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1776",
+      "titulo": "Identidade de Lagrange para Produto Vetorial e Escalar",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1811",
+      "titulo": "Regra do Produto para o Divergente (Campo Escalar vezes Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2734",
+      "titulo": "Álgebra Linear: Produto escalar e ângulo",
+      "materia": "Álgebra Linear",
+      "origem": "proposto"
+     }
+    ]
+   },
+   {
+    "slug": "norma-de-vetor",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1775",
+      "titulo": "Projeção Ortogonal de um Vetor sobre Outro",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1784",
+      "titulo": "Comprimento de Arco de Curva Parametrizada",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1796",
+      "titulo": "Derivada Direcional e Direção de Máxima Taxa de Variação",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1820",
+      "titulo": "Elemento de Área e Integral de Superfície Parametrizada",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1936",
+      "titulo": "Distância de Ponto a Reta e a Plano",
+      "materia": "Geometria Analítica",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23168,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "gradiente",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1770",
+      "titulo": "Convergência do Gradiente Descendente e L-Suavidade",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1797",
+      "titulo": "Ortogonalidade do Gradiente às Curvas e Superfícies de Nível",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1808",
+      "titulo": "Anulamento do Rotacional do Gradiente (Campos Irrotacionais)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "derivada-direcional",
+    "codigo": "LEMA-1796",
+    "titulo": "Derivada Direcional e Direção de Máxima Taxa de Variação",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   },
+   {
+    "slug": "norma-de-vetor",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1775",
+      "titulo": "Projeção Ortogonal de um Vetor sobre Outro",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1784",
+      "titulo": "Comprimento de Arco de Curva Parametrizada",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1796",
+      "titulo": "Derivada Direcional e Direção de Máxima Taxa de Variação",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1820",
+      "titulo": "Elemento de Área e Integral de Superfície Parametrizada",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1936",
+      "titulo": "Distância de Ponto a Reta e a Plano",
+      "materia": "Geometria Analítica",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23169,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "derivada-direcional",
+    "codigo": "LEMA-1796",
+    "titulo": "Derivada Direcional e Direção de Máxima Taxa de Variação",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "sistema-linear",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "sem-candidato",
+    "obs": "candidato léxico único LEMA-2821 (Sistema linear 2x2, Cramer) rejeitado na auditoria: q23012 e q23032 resolvem sistemas gerais por eliminação, e q23169 é 2x2 mas não usa Cramer."
+   }
+  ]
+ },
+ {
+  "id": 23170,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "gradiente",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1770",
+      "titulo": "Convergência do Gradiente Descendente e L-Suavidade",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1797",
+      "titulo": "Ortogonalidade do Gradiente às Curvas e Superfícies de Nível",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1808",
+      "titulo": "Anulamento do Rotacional do Gradiente (Campos Irrotacionais)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "equacao-plano-tangente",
+    "codigo": null,
+    "titulo": null,
+    "tier": 4,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1785",
+      "titulo": "Triedro de Frenet-Serret (Tangente, Normal Principal e Binormal)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1792",
+      "titulo": "Plano Tangente e Aproximação Linear (Diferencial Total)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23171,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "distancia-ponto-plano",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1936",
+      "titulo": "Distância de Ponto a Reta e a Plano",
+      "materia": "Geometria Analítica",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1954",
+      "titulo": "Distância de Ponto a Reta no Plano",
+      "materia": "Geometria Analítica",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2029",
+      "titulo": "Distância de Ponto a Plano no Espaço",
+      "materia": "Geometria Analítica",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "plano-tangente-esfera",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23174,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "analise-hessiana",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "derivadas-parciais",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1791",
+      "titulo": "Teorema de Clairaut-Schwarz (Simetria das Derivadas Mistas)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1795",
+      "titulo": "Teorema de Euler para Funções Homogêneas",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   },
+   {
+    "slug": "teste-pontos-proximos",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ },
+ {
+  "id": 23181,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "multiplicadores-de-lagrange",
+    "codigo": "LEMA-1767",
+    "titulo": "Método dos Multiplicadores de Lagrange",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23187,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "multiplicadores-de-lagrange",
+    "codigo": "LEMA-1767",
+    "titulo": "Método dos Multiplicadores de Lagrange",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ],
+  "auxiliares": []
+ },
+ {
+  "id": 23190,
+  "grupo": "lote1",
+  "verificada": false,
+  "principal": [
+   {
+    "slug": "multiplicadores-de-lagrange",
+    "codigo": "LEMA-1767",
+    "titulo": "Método dos Multiplicadores de Lagrange",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "sistema-de-equacoes",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-0902",
+      "titulo": "Lema Algébrico Tático: Invariante #004 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0907",
+      "titulo": "Lema Algébrico Tático: Invariante #009 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0912",
+      "titulo": "Lema Algébrico Tático: Invariante #014 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0917",
+      "titulo": "Lema Algébrico Tático: Invariante #019 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0922",
+      "titulo": "Lema Algébrico Tático: Invariante #024 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0927",
+      "titulo": "Lema Algébrico Tático: Invariante #029 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0932",
+      "titulo": "Lema Algébrico Tático: Invariante #034 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0937",
+      "titulo": "Lema Algébrico Tático: Invariante #039 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0942",
+      "titulo": "Lema Algébrico Tático: Invariante #044 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0947",
+      "titulo": "Lema Algébrico Tático: Invariante #049 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0952",
+      "titulo": "Lema Algébrico Tático: Invariante #054 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0957",
+      "titulo": "Lema Algébrico Tático: Invariante #059 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0962",
+      "titulo": "Lema Algébrico Tático: Invariante #064 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0967",
+      "titulo": "Lema Algébrico Tático: Invariante #069 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0972",
+      "titulo": "Lema Algébrico Tático: Invariante #074 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0977",
+      "titulo": "Lema Algébrico Tático: Invariante #079 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0982",
+      "titulo": "Lema Algébrico Tático: Invariante #084 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0987",
+      "titulo": "Lema Algébrico Tático: Invariante #089 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0992",
+      "titulo": "Lema Algébrico Tático: Invariante #094 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-0997",
+      "titulo": "Lema Algébrico Tático: Invariante #099 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1002",
+      "titulo": "Lema Algébrico Tático: Invariante #104 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1007",
+      "titulo": "Lema Algébrico Tático: Invariante #109 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1012",
+      "titulo": "Lema Algébrico Tático: Invariante #114 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1017",
+      "titulo": "Lema Algébrico Tático: Invariante #119 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1022",
+      "titulo": "Lema Algébrico Tático: Invariante #124 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1027",
+      "titulo": "Lema Algébrico Tático: Invariante #129 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1032",
+      "titulo": "Lema Algébrico Tático: Invariante #134 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1037",
+      "titulo": "Lema Algébrico Tático: Invariante #139 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1042",
+      "titulo": "Lema Algébrico Tático: Invariante #144 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1047",
+      "titulo": "Lema Algébrico Tático: Invariante #149 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1052",
+      "titulo": "Lema Algébrico Tático: Invariante #154 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1057",
+      "titulo": "Lema Algébrico Tático: Invariante #159 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1062",
+      "titulo": "Lema Algébrico Tático: Invariante #164 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1067",
+      "titulo": "Lema Algébrico Tático: Invariante #169 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1072",
+      "titulo": "Lema Algébrico Tático: Invariante #174 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1077",
+      "titulo": "Lema Algébrico Tático: Invariante #179 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1082",
+      "titulo": "Lema Algébrico Tático: Invariante #184 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1087",
+      "titulo": "Lema Algébrico Tático: Invariante #189 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1092",
+      "titulo": "Lema Algébrico Tático: Invariante #194 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1097",
+      "titulo": "Lema Algébrico Tático: Invariante #199 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1102",
+      "titulo": "Lema Algébrico Tático: Invariante #204 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1107",
+      "titulo": "Lema Algébrico Tático: Invariante #209 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1112",
+      "titulo": "Lema Algébrico Tático: Invariante #214 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1117",
+      "titulo": "Lema Algébrico Tático: Invariante #219 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1122",
+      "titulo": "Lema Algébrico Tático: Invariante #224 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1127",
+      "titulo": "Lema Algébrico Tático: Invariante #229 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1132",
+      "titulo": "Lema Algébrico Tático: Invariante #234 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1137",
+      "titulo": "Lema Algébrico Tático: Invariante #239 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1142",
+      "titulo": "Lema Algébrico Tático: Invariante #244 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1147",
+      "titulo": "Lema Algébrico Tático: Invariante #249 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1152",
+      "titulo": "Lema Algébrico Tático: Invariante #254 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1157",
+      "titulo": "Lema Algébrico Tático: Invariante #259 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1162",
+      "titulo": "Lema Algébrico Tático: Invariante #264 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1167",
+      "titulo": "Lema Algébrico Tático: Invariante #269 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1172",
+      "titulo": "Lema Algébrico Tático: Invariante #274 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1177",
+      "titulo": "Lema Algébrico Tático: Invariante #279 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1182",
+      "titulo": "Lema Algébrico Tático: Invariante #284 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1187",
+      "titulo": "Lema Algébrico Tático: Invariante #289 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1192",
+      "titulo": "Lema Algébrico Tático: Invariante #294 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1197",
+      "titulo": "Lema Algébrico Tático: Invariante #299 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1202",
+      "titulo": "Lema Algébrico Tático: Invariante #304 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1207",
+      "titulo": "Lema Algébrico Tático: Invariante #309 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1212",
+      "titulo": "Lema Algébrico Tático: Invariante #314 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1217",
+      "titulo": "Lema Algébrico Tático: Invariante #319 (Equações e Sistemas)",
+      "materia": "Álgebra",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23191,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "regra-da-cadeia",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1793",
+      "titulo": "Regra da Cadeia Multivariável (Forma Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2761",
+      "titulo": "Cálculo: Regra da cadeia",
+      "materia": "Cálculo",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "derivadas-parciais",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1791",
+      "titulo": "Teorema de Clairaut-Schwarz (Simetria das Derivadas Mistas)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1795",
+      "titulo": "Teorema de Euler para Funções Homogêneas",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23192,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "teorema-funcao-implicita",
+    "codigo": "LEMA-1794",
+    "titulo": "Teorema da Função Implícita (Derivação Implícita via Parciais)",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "derivadas-parciais",
+    "codigo": null,
+    "titulo": null,
+    "tier": 3,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1791",
+      "titulo": "Teorema de Clairaut-Schwarz (Simetria das Derivadas Mistas)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1795",
+      "titulo": "Teorema de Euler para Funções Homogêneas",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23194,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "gradiente",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1770",
+      "titulo": "Convergência do Gradiente Descendente e L-Suavidade",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1797",
+      "titulo": "Ortogonalidade do Gradiente às Curvas e Superfícies de Nível",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1808",
+      "titulo": "Anulamento do Rotacional do Gradiente (Campos Irrotacionais)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     }
+    ]
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "produto-escalar",
+    "codigo": null,
+    "titulo": null,
+    "tier": 2,
+    "confianca": "revisar",
+    "obs": "",
+    "candidatos": [
+     {
+      "codigo": "LEMA-1776",
+      "titulo": "Identidade de Lagrange para Produto Vetorial e Escalar",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-1811",
+      "titulo": "Regra do Produto para o Divergente (Campo Escalar vezes Vetorial)",
+      "materia": "Cálculo",
+      "origem": "banco"
+     },
+     {
+      "codigo": "LEMA-2734",
+      "titulo": "Álgebra Linear: Produto escalar e ângulo",
+      "materia": "Álgebra Linear",
+      "origem": "proposto"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 23198,
+  "grupo": "lote1",
+  "verificada": true,
+  "principal": [
+   {
+    "slug": "multiplicadores-de-lagrange",
+    "codigo": "LEMA-1767",
+    "titulo": "Método dos Multiplicadores de Lagrange",
+    "tier": 2,
+    "confianca": "alta",
+    "obs": ""
+   }
+  ],
+  "auxiliares": [
+   {
+    "slug": "teorema-valor-extremo",
+    "codigo": null,
+    "titulo": null,
+    "tier": null,
+    "confianca": "sem-candidato",
+    "obs": "nenhum lema com título/tópico/gatilho correspondente"
+   }
+  ]
+ }
+]

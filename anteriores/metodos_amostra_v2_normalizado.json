@@ -1,0 +1,108 @@
+[
+  {
+    "id": 12153,
+    "principal": [
+      "geometric_identity_for_sum_of_squared_distances"
+    ],
+    "auxiliares": [
+      "volume_of_a_sphere"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 21203,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 15482,
+    "principal": [
+      "isosceles_triangle_properties"
+    ],
+    "auxiliares": [
+      "cyclic_quadrilaterals"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 12246,
+    "principal": [
+      "nesbitts_inequality"
+    ],
+    "auxiliares": [
+      "am_gm_inequality"
+    ],
+    "verificada": false
+  },
+  {
+    "id": 19680,
+    "principal": [
+      "geometria_de_numeros"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 17203,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 6427,
+    "principal": [
+      "symmetry_and_reflection"
+    ],
+    "auxiliares": [
+      "cyclic_quadrilaterals"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 13567,
+    "principal": [
+      "radical_axis_theorem"
+    ],
+    "auxiliares": [
+      "cevas_theorem"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 10337,
+    "principal": [
+      "formula_para_soma_de_coeficientes_de_expoentes_impares"
+    ],
+    "auxiliares": [
+      "substituicao_de_variaveis"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 22748,
+    "principal": [
+      "holders_inequality"
+    ],
+    "auxiliares": [
+      "am_gm_inequality"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 17694,
+    "principal": [
+      "vector_analysis"
+    ],
+    "auxiliares": [
+      "dot_product_formula"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 4649,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  }
+]

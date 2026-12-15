@@ -1,0 +1,497 @@
+[
+ {
+  "id": 23005,
+  "principal": [
+   "calculo-de-determinante"
+  ],
+  "auxiliares": [
+   "multiplicacao-de-matrizes"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23008,
+  "principal": [
+   "triangularizacao"
+  ],
+  "auxiliares": [
+   "operacoes-elementares-linha"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23012,
+  "principal": [
+   "calculo-de-determinante"
+  ],
+  "auxiliares": [
+   "sistema-linear",
+   "metodo-de-eliminacao"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23014,
+  "principal": [
+   "verificacao-fechamento-adicao"
+  ],
+  "auxiliares": [
+   "verificacao-fechamento-multiplicacao-escalar",
+   "verificacao-existencia-vetor-nulo"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23015,
+  "principal": [
+   "verificacao-fechamento-adicao"
+  ],
+  "auxiliares": [
+   "verificacao-fechamento-multiplicacao-escalar",
+   "verificacao-existencia-vetor-nulo"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23025,
+  "principal": [
+   "verificacao-fechamento-adicao",
+   "verificacao-fechamento-multiplicacao-escalar"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23027,
+  "principal": [
+   "conjunto-gerador"
+  ],
+  "auxiliares": [
+   "independencia-linear"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23032,
+  "principal": [
+   "sistema-linear"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23033,
+  "principal": [
+   "formula-projecao-ortogonal"
+  ],
+  "auxiliares": [
+   "produto-escalar"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23037,
+  "principal": [
+   "expressao-vetores-base-combinacoes-lineares"
+  ],
+  "auxiliares": [
+   "construcao-matriz-mudanca-base"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23048,
+  "principal": [
+   "parametrizacao-de-curvas"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23052,
+  "principal": [
+   "continuidade-funcoes-vetoriais"
+  ],
+  "auxiliares": [
+   "limite-de-funcoes"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23053,
+  "principal": [
+   "parametrizacao-de-curvas"
+  ],
+  "auxiliares": [
+   "calculo-vetores-tangentes",
+   "comprimento-de-curvas"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23057,
+  "principal": [
+   "derivacao-funcoes-vetoriais"
+  ],
+  "auxiliares": [
+   "regra-do-produto"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23059,
+  "principal": [
+   "diferenciacao"
+  ],
+  "auxiliares": [
+   "comparacao-de-vetores"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23063,
+  "principal": [
+   "dominio-funcoes-raiz-quadrada"
+  ],
+  "auxiliares": [
+   "dominio-funcoes-logaritmo",
+   "combinacao-de-restricoes"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23066,
+  "principal": [
+   "substituicao-variaveis"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23067,
+  "principal": [
+   "dominio-funcoes-raiz-quadrada"
+  ],
+  "auxiliares": [
+   "dominio-funcoes-logaritmo",
+   "desigualdades-com-raiz-quadrada",
+   "geometria-no-plano"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23069,
+  "principal": [
+   "analise-de-expressoes"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23073,
+  "principal": [
+   "substituicao-variaveis"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23075,
+  "principal": [
+   "limite-ao-longo-de-caminhos"
+  ],
+  "auxiliares": [
+   "desigualdade-e-estimativa-de-limites"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23084,
+  "principal": [
+   "regra-da-cadeia"
+  ],
+  "auxiliares": [
+   "derivadas-parciais",
+   "derivadas-parciais-segunda-ordem"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23087,
+  "principal": [
+   "definicao-derivada-parcial"
+  ],
+  "auxiliares": [
+   "derivada-funcao-modular"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23089,
+  "principal": [
+   "regra-derivada-integral-limites-variaveis"
+  ],
+  "auxiliares": [
+   "derivadas-parciais"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23092,
+  "principal": [
+   "definicao-diferenciabilidade"
+  ],
+  "auxiliares": [
+   "calculo-de-limites"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23100,
+  "principal": [
+   "limite-ao-longo-de-caminhos"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23101,
+  "principal": [
+   "multiplicadores-de-lagrange"
+  ],
+  "auxiliares": [
+   "otimizacao-com-restricao"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23111,
+  "principal": [
+   "equacao-plano-tangente"
+  ],
+  "auxiliares": [
+   "produto-escalar"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23115,
+  "principal": [
+   "equacao-plano-tangente"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23116,
+  "principal": [
+   "regra-da-cadeia"
+  ],
+  "auxiliares": [
+   "derivadas-parciais"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23130,
+  "principal": [
+   "derivacao-implicita"
+  ],
+  "auxiliares": [
+   "equacao-plano-tangente"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23138,
+  "principal": [
+   "intersecao-superficies"
+  ],
+  "auxiliares": [
+   "parametrizacao-de-curvas",
+   "comprimento-de-curvas"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23142,
+  "principal": [
+   "dominio-funcoes-restricoes"
+  ],
+  "auxiliares": [
+   "analise-de-desigualdades"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23144,
+  "principal": [
+   "limite-funcoes-varias-variaveis"
+  ],
+  "auxiliares": [
+   "continuidade-funcoes-varias-variaveis"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23146,
+  "principal": [
+   "calculo-de-limites"
+  ],
+  "auxiliares": [
+   "substituicao-direta"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23153,
+  "principal": [
+   "regra-do-produto"
+  ],
+  "auxiliares": [
+   "regra-da-cadeia",
+   "definicao-derivada-parcial",
+   "limite-verificar-diferenciabilidade"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23158,
+  "principal": [
+   "diferencial-total"
+  ],
+  "auxiliares": [
+   "derivadas-parciais"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23166,
+  "principal": [
+   "gradiente"
+  ],
+  "auxiliares": [
+   "produto-escalar",
+   "norma-de-vetor"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23168,
+  "principal": [
+   "gradiente"
+  ],
+  "auxiliares": [
+   "derivada-direcional",
+   "norma-de-vetor"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23169,
+  "principal": [
+   "derivada-direcional"
+  ],
+  "auxiliares": [
+   "sistema-linear"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23170,
+  "principal": [
+   "gradiente"
+  ],
+  "auxiliares": [
+   "equacao-plano-tangente"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23171,
+  "principal": [
+   "distancia-ponto-plano"
+  ],
+  "auxiliares": [
+   "plano-tangente-esfera"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23174,
+  "principal": [
+   "analise-hessiana"
+  ],
+  "auxiliares": [
+   "derivadas-parciais",
+   "teste-pontos-proximos"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23181,
+  "principal": [
+   "multiplicadores-de-lagrange"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23187,
+  "principal": [
+   "multiplicadores-de-lagrange"
+  ],
+  "auxiliares": [],
+  "verificada": true
+ },
+ {
+  "id": 23190,
+  "principal": [
+   "multiplicadores-de-lagrange"
+  ],
+  "auxiliares": [
+   "sistema-de-equacoes"
+  ],
+  "verificada": false
+ },
+ {
+  "id": 23191,
+  "principal": [
+   "regra-da-cadeia"
+  ],
+  "auxiliares": [
+   "derivadas-parciais"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23192,
+  "principal": [
+   "teorema-funcao-implicita"
+  ],
+  "auxiliares": [
+   "derivadas-parciais"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23194,
+  "principal": [
+   "gradiente"
+  ],
+  "auxiliares": [
+   "produto-escalar"
+  ],
+  "verificada": true
+ },
+ {
+  "id": 23198,
+  "principal": [
+   "multiplicadores-de-lagrange"
+  ],
+  "auxiliares": [
+   "teorema-valor-extremo"
+  ],
+  "verificada": true
+ }
+]

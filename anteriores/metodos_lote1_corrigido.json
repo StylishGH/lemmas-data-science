@@ -1,0 +1,464 @@
+[
+  {
+    "id": 23012,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 23033,
+    "principal": [
+      "fórmula de projeção ortogonal"
+    ],
+    "auxiliares": [
+      "produto escalar"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23037,
+    "principal": [
+      "Expressão de vetores de uma base como combinações lineares de vetores de outra base"
+    ],
+    "auxiliares": [
+      "Construção da matriz de mudança de base"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23014,
+    "principal": [
+      "Verificação de fechamento sob adição"
+    ],
+    "auxiliares": [
+      "Verificação de fechamento sob multiplicação por escalar",
+      "Verificação da existência do vetor nulo"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23027,
+    "principal": [
+      "spanning set"
+    ],
+    "auxiliares": [
+      "linear independence"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23008,
+    "principal": [
+      "triangularization"
+    ],
+    "auxiliares": [
+      "elementary_row_operations"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23032,
+    "principal": [
+      "sistema linear"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 23025,
+    "principal": [
+      "Verificação de fechamento sob adição e multiplicação por escalar"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 23015,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 23005,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 23170,
+    "principal": [
+      "cálculo de gradiente"
+    ],
+    "auxiliares": [
+      "equação do plano tangente"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23073,
+    "principal": [
+      "substituição"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 23142,
+    "principal": [
+      "domínio de funções com restrições"
+    ],
+    "auxiliares": [
+      "análise de desigualdades"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23111,
+    "principal": [
+      "plano_tangente"
+    ],
+    "auxiliares": [
+      "produto_escalar"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23067,
+    "principal": [
+      "domínio de funções com raiz quadrada"
+    ],
+    "auxiliares": [
+      "domínio de funções com logaritmo",
+      "desigualdades com raiz quadrada",
+      "geometria no plano"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23066,
+    "principal": [
+      "sustitución de variables"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 23174,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 23092,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 23181,
+    "principal": [
+      "método de multiplicadores de Lagrange"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 23048,
+    "principal": [
+      "parametrização de curva parabólica"
+    ],
+    "auxiliares": [
+      "parametrização de segmento de reta"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23169,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 23158,
+    "principal": [
+      "diferencial total"
+    ],
+    "auxiliares": [
+      "cálculo de derivadas parciais"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23115,
+    "principal": [
+      "equação do plano tangente"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 23100,
+    "principal": [
+      "análise de caminhos"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 23063,
+    "principal": [
+      "domínio de funções com raiz quadrada"
+    ],
+    "auxiliares": [
+      "domínio de funções com logaritmo",
+      "combinação de restrições"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23191,
+    "principal": [
+      "regra da cadeia"
+    ],
+    "auxiliares": [
+      "avaliação de derivadas parciais"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23052,
+    "principal": [
+      "continuidade de funções vetoriais"
+    ],
+    "auxiliares": [
+      "limite de funções"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23187,
+    "principal": [
+      "multiplicadores de Lagrange"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 23069,
+    "principal": [
+      "análise de expressões"
+    ],
+    "auxiliares": [],
+    "verificada": true
+  },
+  {
+    "id": 23089,
+    "principal": [
+      "regra da derivada de uma integral com limites variáveis"
+    ],
+    "auxiliares": [
+      "cálculo de derivadas parciais"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23146,
+    "principal": [
+      "limit calculation"
+    ],
+    "auxiliares": [
+      "direct substitution"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23144,
+    "principal": [
+      "limite de funções de várias variáveis"
+    ],
+    "auxiliares": [
+      "continuidade de funções de várias variáveis"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23168,
+    "principal": [
+      "gradiente"
+    ],
+    "auxiliares": [
+      "derivada direcional",
+      "norma de vetor"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23053,
+    "principal": [
+      "parametrização de curvas"
+    ],
+    "auxiliares": [
+      "cálculo de vetores tangentes",
+      "integração para comprimento de curva"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23057,
+    "principal": [
+      "derivação de funções vetoriais"
+    ],
+    "auxiliares": [
+      "regra do produto"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23116,
+    "principal": [
+      "regra da cadeia"
+    ],
+    "auxiliares": [
+      "derivadas parciais"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23166,
+    "principal": [
+      "gradiente"
+    ],
+    "auxiliares": [
+      "produto escalar",
+      "norma de vetor"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23192,
+    "principal": [
+      "Teorema da Função Implícita"
+    ],
+    "auxiliares": [
+      "Derivadas Parciais"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23153,
+    "principal": [
+      "regra do produto"
+    ],
+    "auxiliares": [
+      "regla del producto",
+      "regla de la cadena",
+      "definición de derivada parcial",
+      "límite para verificar diferenciabilidad"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23059,
+    "principal": [
+      "diferenciacao"
+    ],
+    "auxiliares": [
+      "comparacao-de-vetores"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23190,
+    "principal": [
+      "multiplicadores de Lagrange"
+    ],
+    "auxiliares": [
+      "sistema de equações"
+    ],
+    "verificada": false
+  },
+  {
+    "id": 23171,
+    "principal": [
+      "distance from point to plane"
+    ],
+    "auxiliares": [
+      "tangent plane to sphere"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23194,
+    "principal": [
+      "gradiente"
+    ],
+    "auxiliares": [
+      "produto_escalar"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23084,
+    "principal": [
+      "chain rule"
+    ],
+    "auxiliares": [
+      "partial derivatives",
+      "second-order partial derivatives"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23198,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 23138,
+    "principal": [
+      "interseção de superfícies"
+    ],
+    "auxiliares": [
+      "parametrização de curvas planas",
+      "comprimento de curvas"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23101,
+    "principal": [
+      "método dos multiplicadores de Lagrange"
+    ],
+    "auxiliares": [
+      "otimização com restrição"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23087,
+    "principal": [
+      "definição de derivada parcial"
+    ],
+    "auxiliares": [
+      "derivada de função modular"
+    ],
+    "verificada": true
+  },
+  {
+    "id": 23075,
+    "principal": [],
+    "auxiliares": [],
+    "verificada": false
+  },
+  {
+    "id": 23130,
+    "principal": [
+      "Derivação implícita"
+    ],
+    "auxiliares": [
+      "Equação do plano tangente"
+    ],
+    "verificada": true
+  }
+]
