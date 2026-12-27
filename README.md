@@ -4,7 +4,7 @@
 
 O [LemmaS](https://lemmas.com.br) é minha plataforma de estudo de matemática, com mais de 21 mil questões. Este repositório conta, etapa por etapa, como vou refazer a classificação dessas questões e medir se ela funciona.
 
-> **Situação:** diagnóstico inicial feito, objetivos 0 e 1 em andamento. O primeiro resultado está em [Os rótulos de matéria](#os-rótulos-de-matéria). As metas da tabela ainda não são resultados.
+> **Situação:** diagnóstico inicial feito, objetivos 0 e 1 em andamento. Os primeiros resultados estão em [Os rótulos de matéria](#os-rótulos-de-matéria) e [O modelo de matéria](#o-modelo-de-matéria). As metas da tabela ainda não são resultados.
 
 ## O problema
 
@@ -91,7 +91,9 @@ Trocando o banco pelo rótulo final, 10 das 130 questões foram consertadas e 1 
 
 **4. A média escondia um erro.** Olhando os resultados, vi que o Qwen tinha marcado 517 questões como Lógica Matemática. Quase todas eram problemas de olimpíada sobre jogos, tabuleiros e contagem. Parte da culpa era do meu prompt. Corrigi a regra e sobraram 75. No caminho apareceram questões que nem são de matemática, como química do ENEM e história.
 
-**O que mudou no banco inteiro:** a matéria principal trocou em 3.196 das 21.442 questões (15%), e 4.020 (19%) passaram a ter mais de uma matéria.
+**5. Faltavam duas matérias.** Estatística e Matemática Financeira só existiam como tópico, e a LLM não podia escolher o que não estava na lista: mandava quase tudo para Aritmética. Criei as duas, com 76 e 13 questões, revisadas uma a uma.
+
+**O que mudou no banco inteiro:** a matéria principal trocou em 3.231 das 21.442 questões (15%), e 4.019 (19%) passaram a ter mais de uma matéria.
 
 ### O que esse resultado não prova
 
@@ -100,7 +102,26 @@ Trocando o banco pelo rótulo final, 10 das 130 questões foram consertadas e 1 
 - **Das matérias extras, só metade bate com o meu gabarito.** Elas ainda precisam melhorar.
 - **O site ainda não mudou.** Os rótulos novos não foram para o LemmaS.
 
-**A seguir:** treinar o modelo simples com esses rótulos. O ponto de partida é TF-IDF com LinearSVC, que chega a F1 macro de 0,68 contra os rótulos antigos do banco.
+## O modelo de matéria
+
+*Objetivo 1, segunda parte.*
+
+Com os rótulos corrigidos, treinei um modelo que lê só o enunciado e roda sem GPU: TF-IDF com LinearSVC. As 130 questões da prova nunca entram no treino.
+
+**Corrigir os rótulos valeu a pena?** Treinei o mesmo modelo, com as mesmas 21.249 questões, mudando só o rótulo:
+
+| Treinado com | Principal certa nas 130 | Intervalo de 95% |
+| --- | ---: | :-: |
+| Rótulos antigos do banco | 78% | 70 a 84% |
+| **Rótulos corrigidos** | **83%** | 76 a 89% |
+
+**Ainda falta para a meta.** Na validação cruzada, com 15 matérias, o F1 macro é 0,74 e a meta é 0,80. As matérias mais difíceis são Aritmética (0,50), Trigonometria (0,60) e Geometria Analítica (0,61).
+
+**O modelo avisa quando está em dúvida.** Ele compara a primeira matéria com a segunda. Em 77% das questões a folga é boa, e nelas ele acerta 88% dos rótulos finais. As outras 23% saem marcadas para uma pessoa conferir, junto com toda questão que fala de juros ou parcelas.
+
+**Cuidado ao ler esses números:** a regra dos rótulos foi escolhida nas mesmas 130 questões, então os 83% também podem estar otimistas. E a validação cruzada compara com rótulos que ainda têm erro. Estatística (0,73) e Matemática Financeira (0,83) têm poucas questões, achadas em parte por palavras-chave, então a nota delas deve cair em questões novas. Nenhuma das 130 é dessas duas matérias.
+
+**A seguir:** rotular às cegas questões que nem a regra nem o modelo viram, e atacar as três matérias mais fracas.
 
 ## Como vou medir
 
@@ -121,9 +142,9 @@ A pasta [`anteriores/`](anteriores) guarda um piloto de similaridade com 62 ques
 | [`bi/`](bi) | Painel Power BI da fase 1, em imagem e PDF |
 | [`anteriores/`](anteriores) | Dados e mapas de calor do piloto |
 | [`notebooks/`](notebooks) | A história em ordem: [base](notebooks/01-eda.ipynb), [auditoria](notebooks/02-ael.ipynb), [Qwen](notebooks/03-llm-colab.ipynb) e [Gemma](notebooks/04-llm-gemma-colab.ipynb) |
-| [`src/`](src) | Junção e avaliação dos rótulos, e carga no PostgreSQL |
+| [`src/`](src) | Rótulos, treino do modelo, classificação de questões novas e carga no PostgreSQL |
 | [`sql/`](sql) | Consultas da fase 1 |
-| [`tests/`](tests) | Testes da regra que junta os rótulos |
+| [`tests/`](tests) | Testes da regra dos rótulos e do modelo |
 | [`data/`](data) | Rótulos das 130 questões, ajustes feitos à mão e explicação dos dados |
 
 O código e os resultados entram conforme cada objetivo avança. Enunciados e soluções não são publicados aqui.
@@ -135,6 +156,8 @@ pip install -r requirements.txt
 python src/avaliar_rotulos.py          # refaz a tabela com o que está no repositório
 python -m unittest discover -s tests
 python src/juntar_rotulos.py           # precisa dos dados locais em data/raw
+python src/treinar.py                  # treina, mede e salva o modelo
+python src/classificar.py novas.csv classificadas.csv
 ```
 
 ## Autor

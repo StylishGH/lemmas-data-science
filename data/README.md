@@ -7,6 +7,7 @@ Enunciados e soluções não são versionados. Os notebooks esperam os arquivos 
 | Arquivo | O que tem |
 | --- | --- |
 | `avaliacao/rotulos_130.csv` | As 130 questões da prova: o meu rótulo, o do banco e o de cada LLM. Só id, matérias e tópico. |
+| `avaliacao/modelo_materia.json` | As notas do modelo, gravadas por `src/treinar.py` |
 | `ajustes_rotulos.csv` | Ajustes decididos na revisão, com o motivo. `materia` fixa a principal e `excluir` tira a questão do treino. |
 
 A lista de ajustes veio de uma busca por palavras-chave e da leitura dos casos, com ajuda do Claude. Pode ter ficado algum de fora.
