@@ -4,7 +4,7 @@
 
 O [LemmaS](https://lemmas.com.br) é minha plataforma de estudo de matemática, com mais de 21 mil questões. Este repositório conta, etapa por etapa, como vou refazer a classificação dessas questões e medir se ela funciona.
 
-> **Situação:** diagnóstico inicial feito, objetivo 0 em andamento. As metas abaixo ainda não são resultados.
+> **Situação:** diagnóstico inicial feito, objetivos 0 e 1 em andamento. O primeiro resultado está em [Os rótulos de matéria](#os-rótulos-de-matéria). As metas da tabela ainda não são resultados.
 
 ## O problema
 
@@ -46,7 +46,7 @@ São nove objetivos. Cada um tem uma pergunta, um teste e um resultado, inclusiv
 | | Objetivo | Pergunta | Meta inicial | Situação |
 | :-: | --- | --- | --- | --- |
 | 0 | Base e catálogo limpos | Quanto do banco está certo? | Base recriada com um comando e nenhum lema de enchimento | Em andamento |
-| 1 | Matéria e tópico | Um modelo simples classifica pelo enunciado? | F1 macro de 0,80 em matéria | A fazer |
+| 1 | Matéria e tópico | Um modelo simples classifica pelo enunciado? | F1 macro de 0,80 em matéria | Em andamento |
 | 2 | Resolver a questão | A IA chega ao gabarito? | 80% de acerto em provas militares de 2026 | A fazer |
 | 3 | Atribuir o lema | Resolução ou enunciado? | 90% de precisão nas ligações publicadas | A fazer |
 | 4 | Lemas próximos | Uma fórmula supera embeddings sozinhos? | Vencer em nDCG@3 | A fazer |
@@ -66,6 +66,42 @@ flowchart LR
     G --> F
 ```
 
+## Os rótulos de matéria
+
+*Objetivo 1, primeira parte.*
+
+Um modelo só aprende o que os rótulos ensinam. Então, antes de treinar, fui ver se a matéria marcada no banco estava certa.
+
+**1. O banco parecia ótimo, até eu tapar a resposta.** Na primeira auditoria ele acertou 94 de 99 questões, mas eu via o rótulo dele enquanto marcava o meu. Refiz às cegas, com 130 questões, e ele acertou 94 de 130 (72%).
+
+**2. Uma LLM sozinha não resolveu.** O Qwen3.8 27B, lendo só o enunciado, empatou com o banco: 94 de 130. O Gemma 4 31B fez 99, diferença que pode ser sorte.
+
+**3. Os dois juntos acertam mais.** Banco e LLM erram em questões diferentes. A regra é uma pergunta só: *a matéria do banco aparece na lista da LLM?* Se sim, fica a do banco. Se não, entra a primeira da LLM.
+
+| Forma de rotular | Principal certa | Intervalo de 95% | F1 por questão |
+| --- | ---: | :-: | ---: |
+| Só o banco | 72% | 64 a 79% | 0,60 |
+| Só o Qwen | 72% | 64 a 79% | 0,65 |
+| Só o Gemma | 76% | 68 a 83% | 0,64 |
+| **Rótulo final: banco + Qwen** | **79%** | 71 a 85% | **0,68** |
+
+*130 questões rotuladas à mão. A principal conta como certa quando está entre as matérias que eu marquei. O F1 por questão compara a lista inteira. Para refazer a tabela: `python src/avaliar_rotulos.py`.*
+
+Trocando o banco pelo rótulo final, 10 das 130 questões foram consertadas e 1 foi estragada.
+
+**4. A média escondia um erro.** Olhando os resultados, vi que o Qwen tinha marcado 517 questões como Lógica Matemática. Quase todas eram problemas de olimpíada sobre jogos, tabuleiros e contagem. Parte da culpa era do meu prompt. Corrigi a regra e sobraram 75. No caminho apareceram questões que nem são de matemática, como química do ENEM e história.
+
+**O que mudou no banco inteiro:** a matéria principal trocou em 3.196 das 21.442 questões (15%), e 4.020 (19%) passaram a ter mais de uma matéria.
+
+### O que esse resultado não prova
+
+- **A nota pode estar otimista.** Escolhi a regra olhando essas mesmas 130 questões. Falta confirmar em questões novas.
+- **O gabarito é de uma pessoa só.** Rotulando 30 questões duas vezes, repeti a matéria principal em 18.
+- **Das matérias extras, só metade bate com o meu gabarito.** Elas ainda precisam melhorar.
+- **O site ainda não mudou.** Os rótulos novos não foram para o LemmaS.
+
+**A seguir:** treinar o modelo simples com esses rótulos. O ponto de partida é TF-IDF com LinearSVC, que chega a F1 macro de 0,68 contra os rótulos antigos do banco.
+
 ## Como vou medir
 
 - A métrica e a meta são escolhidas antes do teste.
@@ -84,9 +120,22 @@ A pasta [`anteriores/`](anteriores) guarda um piloto de similaridade com 62 ques
 | --- | --- |
 | [`bi/`](bi) | Painel Power BI da fase 1, em imagem e PDF |
 | [`anteriores/`](anteriores) | Dados e mapas de calor do piloto |
-| [`data/`](data) | Explicação dos dados, que não são versionados |
+| [`notebooks/`](notebooks) | A história em ordem: [base](notebooks/01-eda.ipynb), [auditoria](notebooks/02-ael.ipynb), [Qwen](notebooks/03-llm-colab.ipynb) e [Gemma](notebooks/04-llm-gemma-colab.ipynb) |
+| [`src/`](src) | Junção e avaliação dos rótulos, e carga no PostgreSQL |
+| [`sql/`](sql) | Consultas da fase 1 |
+| [`tests/`](tests) | Testes da regra que junta os rótulos |
+| [`data/`](data) | Rótulos das 130 questões, ajustes feitos à mão e explicação dos dados |
 
-As consultas SQL, o código e os resultados entram conforme cada objetivo avança. Enunciados e soluções não são publicados aqui.
+O código e os resultados entram conforme cada objetivo avança. Enunciados e soluções não são publicados aqui.
+
+### Para rodar
+
+```bash
+pip install -r requirements.txt
+python src/avaliar_rotulos.py          # refaz a tabela com o que está no repositório
+python -m unittest discover -s tests
+python src/juntar_rotulos.py           # precisa dos dados locais em data/raw
+```
 
 ## Autor
 

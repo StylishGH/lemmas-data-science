@@ -1,0 +1,131 @@
+id,humano,banco,topico,gemma4,v1,v2
+214,Teoria dos Números,Probabilidade e Combinatória,Análise Combinatória,"Lógica Matemática, Teoria dos Números","Lógica Matemática, Teoria dos Números","Lógica Matemática, Teoria dos Números"
+675,Geometria Plana,Geometria Plana,Geometria Plana,Geometria Plana,Geometria Plana,Geometria Plana
+1270,Geometria Analítica,Geometria Analítica,Geometria Analítica,"Geometria Analítica, Geometria Plana","Geometria Analítica, Geometria Plana",Geometria Analítica
+1295,"Aritmética, Álgebra",Matemática Básica,Matemática Básica,Aritmética,"Álgebra, Aritmética",Álgebra
+1484,Funções,Funções,Matemática Básica,"Funções, Álgebra","Funções, Álgebra",Funções
+1704,Geometria Plana,Geometria Plana,Geometria Plana,Geometria Plana,Geometria Plana,Geometria Plana
+2574,Álgebra,Álgebra,Álgebra,"Álgebra, Teoria dos Números","Álgebra, Teoria dos Números",Álgebra
+2980,Geometria Plana,Geometria Plana,Geometria Plana,"Geometria Plana, Álgebra","Geometria Plana, Trigonometria",Geometria Plana
+2991,Polinômios e Complexos,Polinômios e Complexos,Polinômios e Complexos,Polinômios e Complexos,"Polinômios e Complexos, Álgebra",Polinômios e Complexos
+3504,Álgebra Linear,Álgebra,Álgebra,"Álgebra Linear, Probabilidade e Combinatória","Álgebra Linear, Probabilidade e Combinatória","Álgebra Linear, Probabilidade e Combinatória"
+3640,"Teoria dos Números, Aritmética, Álgebra",Álgebra,Geral,"Funções, Aritmética","Funções, Álgebra",Funções
+3676,"Teoria dos Números, Aritmética",Probabilidade e Combinatória,Geral,"Probabilidade e Combinatória, Teoria dos Números","Probabilidade e Combinatória, Teoria dos Números",Probabilidade e Combinatória
+3917,"Funções, Trigonometria, Álgebra",Trigonometria,Trigonometria Geométrica,"Trigonometria, Aritmética","Trigonometria, Álgebra",Trigonometria
+4155,Polinômios e Complexos,Polinômios e Complexos,Polinômios,"Polinômios e Complexos, Cálculo","Polinômios e Complexos, Álgebra",Polinômios e Complexos
+4203,Geometria Plana,Geometria Plana,Círculos e Circunferências,Geometria Plana,"Geometria Analítica, Geometria Plana",Geometria Plana
+4216,"Geometria Plana, Probabilidade e Combinatória",Geometria Plana,Geometria Combinatória,"Álgebra, Geometria Plana, Teoria dos Números","Teoria dos Números, Geometria Plana",Teoria dos Números
+4380,Geometria Plana,Geometria Plana,Geometria Angular,"Álgebra, Geometria Plana","Álgebra, Geometria Plana","Álgebra, Geometria Plana"
+4388,"Geometria Analítica, Funções",Geometria Analítica,Plano Cartesiano,"Teoria dos Números, Geometria Analítica","Geometria Analítica, Aritmética",Geometria Analítica
+4721,Álgebra,Álgebra,Desigualdades,"Álgebra, Aritmética","Álgebra, Aritmética",Álgebra
+4844,Geometria Plana,Geometria Plana,Quadriláteros Notáveis,Geometria Plana,Geometria Plana,Geometria Plana
+4942,"Geometria Plana, Álgebra",Geometria Plana,Relações Métricas,"Geometria Plana, Aritmética","Geometria Plana, Álgebra",Geometria Plana
+4959,Álgebra,Álgebra,Sequências e Séries,"Álgebra, Lógica Matemática","Álgebra, Aritmética",Álgebra
+5074,"Polinômios e Complexos, Lógica Matemática, Álgebra",Álgebra,Estruturas Algébricas,"Polinômios e Complexos, Probabilidade e Combinatória, Teoria dos Números","Polinômios e Complexos, Probabilidade e Combinatória","Probabilidade e Combinatória, Polinômios e Complexos"
+5236,Geometria Plana,Geometria Plana,Concorrência e Colinearidade,Geometria Plana,"Geometria Plana, Álgebra",Geometria Plana
+5238,"Teoria dos Números, Álgebra",Probabilidade e Combinatória,Análise Combinatória,"Probabilidade e Combinatória, Lógica Matemática","Probabilidade e Combinatória, Lógica Matemática",Probabilidade e Combinatória
+5273,Álgebra,Álgebra,Aritmética Básica,"Álgebra, Teoria dos Números","Álgebra, Teoria dos Números",Álgebra
+5454,"Teoria dos Números, Álgebra",Teoria dos Números,Aritmética Modular,"Teoria dos Números, Aritmética",Teoria dos Números,Teoria dos Números
+5617,Álgebra,Álgebra,Desigualdades,"Álgebra, Funções","Álgebra, Funções",Álgebra
+5654,Teoria dos Números,Teoria dos Números,Aritmética Modular,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+5716,Geometria Plana,Geometria Plana,Lugares Geométricos,"Probabilidade e Combinatória, Geometria Plana","Probabilidade e Combinatória, Geometria Plana",Probabilidade e Combinatória
+5864,Geometria Plana,Geometria Plana,Transformações Geométricas,Geometria Plana,Geometria Plana,Geometria Plana
+6057,"Álgebra, Teoria dos Números",Álgebra,Sequências e Séries,"Álgebra, Teoria dos Números","Teoria dos Números, Álgebra","Teoria dos Números, Álgebra"
+6208,"Teoria dos Números, Álgebra",Teoria dos Números,Números Primos,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+6626,"Teoria dos Números, Álgebra",Álgebra,Desigualdades,Álgebra,"Álgebra, Aritmética",Álgebra
+6813,"Lógica Matemática, Teoria dos Números",Probabilidade e Combinatória,Teoria dos Jogos,"Álgebra, Lógica Matemática","Lógica Matemática, Álgebra",Lógica Matemática
+6853,Álgebra,Probabilidade e Combinatória,Probabilidade,"Probabilidade e Combinatória, Aritmética",Probabilidade e Combinatória,Probabilidade e Combinatória
+6880,Teoria dos Números,Teoria dos Números,Divisibilidade,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+7248,Geometria Plana,Geometria Plana,Triângulos,Geometria Plana,Geometria Plana,Geometria Plana
+7313,Funções,Álgebra,Aritmética Básica,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+7583,"Polinômios e Complexos, Álgebra",Polinômios e Complexos,Números Complexos,"Polinômios e Complexos, Álgebra","Polinômios e Complexos, Teoria dos Números",Polinômios e Complexos
+7637,Álgebra,Álgebra,Desigualdades,"Álgebra, Lógica Matemática","Álgebra, Trigonometria",Álgebra
+7863,Probabilidade e Combinatória,Probabilidade e Combinatória,Análise Combinatória,Probabilidade e Combinatória,"Probabilidade e Combinatória, Lógica Matemática",Probabilidade e Combinatória
+7968,Polinômios e Complexos,Polinômios e Complexos,Polinômios,"Polinômios e Complexos, Teoria dos Números, Aritmética","Teoria dos Números, Polinômios e Complexos","Teoria dos Números, Polinômios e Complexos"
+8340,Probabilidade e Combinatória,Teoria dos Números,Teoria dos Números Geral,"Álgebra, Aritmética","Álgebra, Geometria Plana",Álgebra
+8533,Geometria Plana,Geometria Plana,Triângulos,Geometria Plana,"Geometria Analítica, Geometria Plana",Geometria Analítica
+8831,"Álgebra, Probabilidade e Combinatória",Probabilidade e Combinatória,Análise Combinatória,"Lógica Matemática, Álgebra","Álgebra, Lógica Matemática",Lógica Matemática
+8934,Aritmética,Álgebra,Aritmética Básica,Aritmética,Aritmética,Aritmética
+9110,"Probabilidade e Combinatória, Teoria dos Números",Probabilidade e Combinatória,Análise Combinatória,"Teoria dos Números, Probabilidade e Combinatória","Teoria dos Números, Álgebra","Teoria dos Números, Aritmética"
+9151,Geometria Plana,Geometria Plana,Transformações Geométricas,Geometria Plana,"Geometria Plana, Geometria Analítica",Geometria Plana
+9446,"Funções, Polinômios e Complexos, Álgebra",Polinômios e Complexos,Polinômios,"Teoria dos Números, Álgebra","Funções, Álgebra",Álgebra
+9482,Álgebra,Teoria dos Números,Divisibilidade,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+9521,"Polinômios e Complexos, Teoria dos Números",Polinômios e Complexos,Polinômios,"Teoria dos Números, Polinômios e Complexos","Polinômios e Complexos, Teoria dos Números","Polinômios e Complexos, Teoria dos Números"
+9725,Teoria dos Números,Teoria dos Números,Equações Diofantinas,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+9736,"Polinômios e Complexos, Álgebra",Funções,Funções Elementares,"Álgebra, Funções","Álgebra, Polinômios e Complexos",Álgebra
+9770,Álgebra,Polinômios e Complexos,Polinômios,"Álgebra, Polinômios e Complexos","Álgebra, Teoria dos Números",Álgebra
+9948,Álgebra,Teoria dos Números,Resíduos e Ordens,"Teoria dos Números, Aritmética","Teoria dos Números, Funções",Teoria dos Números
+10007,"Probabilidade e Combinatória, Álgebra",Probabilidade e Combinatória,Análise Combinatória,"Probabilidade e Combinatória, Lógica Matemática","Probabilidade e Combinatória, Lógica Matemática",Probabilidade e Combinatória
+10203,"Geometria Analítica, Álgebra",Geometria Analítica,Plano Cartesiano,"Cálculo, Geometria Analítica, Álgebra","Cálculo, Geometria Analítica","Cálculo, Geometria Analítica"
+10395,"Teoria dos Números, Lógica Matemática",Probabilidade e Combinatória,Análise Combinatória,"Probabilidade e Combinatória, Teoria dos Números","Probabilidade e Combinatória, Teoria dos Números",Probabilidade e Combinatória
+10753,"Funções, Trigonometria, Álgebra",Teoria dos Números,Funções Aritméticas,"Funções, Trigonometria","Trigonometria, Funções",Trigonometria
+10862,Probabilidade e Combinatória,Probabilidade e Combinatória,Probabilidade,Probabilidade e Combinatória,Probabilidade e Combinatória,Probabilidade e Combinatória
+10893,"Probabilidade e Combinatória, Álgebra",Probabilidade e Combinatória,Análise Combinatória,"Probabilidade e Combinatória, Lógica Matemática","Probabilidade e Combinatória, Álgebra",Álgebra
+10935,"Funções, Álgebra",Teoria dos Números,Funções Aritméticas,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+11063,"Polinômios e Complexos, Funções",Funções,Funções Elementares,"Polinômios e Complexos, Álgebra","Polinômios e Complexos, Álgebra",Polinômios e Complexos
+11296,Probabilidade e Combinatória,Probabilidade e Combinatória,Teoria dos Jogos,"Probabilidade e Combinatória, Lógica Matemática","Lógica Matemática, Probabilidade e Combinatória",Lógica Matemática
+11312,Geometria Plana,Geometria Plana,Triângulos,Geometria Plana,Geometria Plana,Geometria Plana
+11478,"Álgebra Linear, Álgebra",Álgebra Linear,Matrizes,"Álgebra Linear, Polinômios e Complexos","Álgebra Linear, Polinômios e Complexos",Álgebra Linear
+11873,"Teoria dos Números, Álgebra",Álgebra,Sequências e Séries,"Álgebra, Álgebra Linear","Álgebra, Álgebra Linear",Álgebra
+12098,"Teoria dos Números, Lógica Matemática",Álgebra,Sequências e Séries,Aritmética,"Álgebra, Aritmética",Álgebra
+12212,"Geometria Analítica, Geometria Plana, Álgebra",Probabilidade e Combinatória,Análise Combinatória,"Geometria Plana, Lógica Matemática","Probabilidade e Combinatória, Geometria Plana","Geometria Plana, Lógica Matemática"
+12502,Geometria Plana,Geometria Plana,Quadriláteros Notáveis,Geometria Plana,Geometria Plana,Geometria Analítica
+12741,"Álgebra Linear, Álgebra",Álgebra Linear,Matrizes,"Álgebra Linear, Polinômios e Complexos","Álgebra Linear, Álgebra",Álgebra Linear
+12782,"Álgebra, Polinômios e Complexos, Funções, Teoria dos Números",Polinômios e Complexos,Polinômios,"Polinômios e Complexos, Álgebra","Polinômios e Complexos, Teoria dos Números",Polinômios e Complexos
+12833,Geometria Plana,Geometria Plana,Triângulos,"Geometria Plana, Teoria dos Números","Geometria Plana, Teoria dos Números","Geometria Plana, Teoria dos Números"
+12838,Geometria Plana,Geometria Plana,Transformações Geométricas,Geometria Plana,Geometria Plana,Geometria Plana
+12991,Funções,Funções,Equações Funcionais,"Funções, Álgebra",Funções,Funções
+13092,"Teoria dos Números, Aritmética, Álgebra",Teoria dos Números,Aritmética Modular,"Teoria dos Números, Álgebra",,
+13142,"Teoria dos Números, Lógica Matemática",Probabilidade e Combinatória,Análise Combinatória,"Teoria dos Números, Lógica Matemática","Teoria dos Números, Lógica Matemática",Teoria dos Números
+13173,"Teoria dos Números, Álgebra",Teoria dos Números,Equações Diofantinas,"Teoria dos Números, Álgebra","Teoria dos Números, Aritmética",Teoria dos Números
+13271,Geometria Plana,Geometria Plana,Triângulos,"Geometria Plana, Álgebra","Geometria Plana, Álgebra",Geometria Plana
+13284,Teoria dos Números,Probabilidade e Combinatória,Análise Combinatória,"Teoria dos Números, Aritmética","Probabilidade e Combinatória, Teoria dos Números","Probabilidade e Combinatória, Teoria dos Números"
+13311,Teoria dos Números,Teoria dos Números,Divisibilidade,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+13400,"Geometria Plana, Álgebra",Geometria Plana,Triângulos,"Geometria Plana, Álgebra","Álgebra, Geometria Plana","Álgebra, Geometria Plana"
+13618,Geometria Plana,Geometria Plana,Lugares Geométricos,"Geometria Plana, Lógica Matemática","Geometria Plana, Álgebra Linear",Geometria Plana
+14037,"Probabilidade e Combinatória, Lógica Matemática",Probabilidade e Combinatória,Análise Combinatória,Lógica Matemática,"Lógica Matemática, Aritmética",Lógica Matemática
+14228,"Teoria dos Números, Geometria Plana, Álgebra",Probabilidade e Combinatória,Análise Combinatória,"Teoria dos Números, Lógica Matemática","Teoria dos Números, Probabilidade e Combinatória","Teoria dos Números, Geometria Plana"
+14513,Álgebra,Álgebra,Aritmética Básica,"Álgebra, Aritmética","Álgebra, Teoria dos Números",Teoria dos Números
+14860,"Teoria dos Números, Lógica Matemática",Álgebra,Aritmética Básica,"Álgebra, Aritmética","Álgebra, Aritmética",Álgebra
+14947,Teoria dos Números,Álgebra,Aritmética Básica,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+14970,Geometria Plana,Probabilidade e Combinatória,Análise Combinatória,"Lógica Matemática, Probabilidade e Combinatória","Lógica Matemática, Geometria Plana",Lógica Matemática
+15388,Geometria Plana,Geometria Plana,Círculos e Circunferências,Geometria Plana,Geometria Plana,Geometria Plana
+15673,"Teoria dos Números, Álgebra",Álgebra,Aritmética Básica,"Teoria dos Números, Lógica Matemática","Teoria dos Números, Álgebra",Teoria dos Números
+15916,Geometria Plana,Geometria Plana,Transformações Geométricas,"Geometria Plana, Álgebra Linear",Geometria Plana,Geometria Plana
+15949,"Funções, Lógica Matemática, Álgebra",Probabilidade e Combinatória,Lógica Matemática,"Lógica Matemática, Funções","Lógica Matemática, Teoria dos Números",Lógica Matemática
+16133,Teoria dos Números,Teoria dos Números,Divisibilidade,"Teoria dos Números, Lógica Matemática","Teoria dos Números, Lógica Matemática",Teoria dos Números
+17206,Teoria dos Números,Álgebra,Desigualdades,"Teoria dos Números, Álgebra","Teoria dos Números, Álgebra",Teoria dos Números
+17328,Álgebra,Álgebra,Desigualdades,"Álgebra, Trigonometria",Álgebra,Álgebra
+17500,"Teoria dos Números, Álgebra, Probabilidade e Combinatória",Probabilidade e Combinatória,Análise Combinatória,"Probabilidade e Combinatória, Lógica Matemática","Teoria dos Números, Probabilidade e Combinatória",Probabilidade e Combinatória
+17773,"Teoria dos Números, Cálculo, Álgebra",Teoria dos Números,Funções Aritméticas,"Funções, Teoria dos Números, Cálculo","Teoria dos Números, Funções",Teoria dos Números
+17850,Álgebra,Teoria dos Números,Funções Aritméticas,"Teoria dos Números, Funções","Teoria dos Números, Funções",Teoria dos Números
+17879,"Geometria Plana, Trigonometria",Geometria Plana,Quadriláteros Notáveis,Geometria Plana,Geometria Plana,Geometria Plana
+18087,"Teoria dos Números, Álgebra, Geometria Plana",Teoria dos Números,Aritmética Modular,"Geometria Plana, Álgebra","Geometria Plana, Lógica Matemática",Lógica Matemática
+18258,"Álgebra, Teoria dos Números",Álgebra,Sequências e Séries,"Álgebra, Aritmética","Álgebra, Aritmética","Álgebra, Aritmética"
+18331,Teoria dos Números,Probabilidade e Combinatória,Análise Combinatória,Probabilidade e Combinatória,Probabilidade e Combinatória,Probabilidade e Combinatória
+18595,"Polinômios e Complexos, Funções, Álgebra",Polinômios e Complexos,Polinômios,"Polinômios e Complexos, Álgebra","Polinômios e Complexos, Álgebra",Polinômios e Complexos
+18629,"Probabilidade e Combinatória, Teoria dos Números",Álgebra,Aritmética Básica,"Teoria dos Números, Lógica Matemática","Teoria dos Números, Aritmética",Teoria dos Números
+18638,Polinômios e Complexos,Polinômios e Complexos,Polinômios,"Polinômios e Complexos, Funções","Polinômios e Complexos, Álgebra",Polinômios e Complexos
+18741,"Teoria dos Números, Álgebra",Teoria dos Números,Equações Diofantinas,"Teoria dos Números, Álgebra","Polinômios e Complexos, Teoria dos Números",Teoria dos Números
+18840,"Geometria Plana, Álgebra",Trigonometria,Trigonometria no Triângulo,"Geometria Plana, Álgebra","Geometria Plana, Funções",Geometria Plana
+19072,Geometria Plana,Geometria Plana,Quadriláteros Notáveis,Geometria Plana,Geometria Plana,Geometria Plana
+19536,"Geometria Plana, Probabilidade e Combinatória",Probabilidade e Combinatória,Análise Combinatória,"Álgebra, Aritmética","Álgebra, Geometria Plana",Álgebra
+19539,"Álgebra, Polinômios e Complexos",Funções,Funções Exponenciais e Logarítmicas,"Funções, Álgebra","Funções, Álgebra",Funções
+19640,Probabilidade e Combinatória,Probabilidade e Combinatória,Probabilidade,"Probabilidade e Combinatória, Lógica Matemática","Probabilidade e Combinatória, Funções",Probabilidade e Combinatória
+19752,Teoria dos Números,Álgebra,Aritmética Básica,"Teoria dos Números, Álgebra","Álgebra, Teoria dos Números",Álgebra
+19859,"Geometria Plana, Álgebra, Aritmética",Trigonometria,Trigonometria no Triângulo,"Geometria Plana, Álgebra","Geometria Analítica, Geometria Plana",Geometria Analítica
+19877,Geometria Plana,Geometria Plana,Triângulos,"Geometria Plana, Geometria Analítica","Geometria Analítica, Geometria Plana",Geometria Analítica
+19974,Probabilidade e Combinatória,Probabilidade e Combinatória,Análise Combinatória,"Lógica Matemática, Teoria dos Números","Lógica Matemática, Probabilidade e Combinatória",Lógica Matemática
+20261,Geometria Plana,Geometria Plana,Círculos e Circunferências,"Geometria Plana, Geometria Analítica",Geometria Plana,Geometria Plana
+20562,"Funções, Trigonometria, Álgebra",Funções,Funções Elementares,"Cálculo, Trigonometria, Álgebra","Funções, Trigonometria, Álgebra","Funções, Trigonometria"
+21011,"Álgebra, Lógica Matemática",Álgebra,Sequências e Séries,"Polinômios e Complexos, Álgebra","Álgebra, Funções",Álgebra
+21330,Álgebra,Probabilidade e Combinatória,Análise Combinatória,"Álgebra, Aritmética","Teoria dos Números, Álgebra",Lógica Matemática
+21464,Teoria dos Números,Teoria dos Números,Divisibilidade,"Teoria dos Números, Álgebra","Teoria dos Números, Lógica Matemática",Teoria dos Números
+21488,Geometria Plana,Geometria Plana,Quadriláteros Notáveis,"Geometria Plana, Álgebra","Geometria Plana, Álgebra",Geometria Plana
+21846,"Funções, Trigonometria",Trigonometria,Funções Trigonométricas,"Trigonometria, Álgebra","Trigonometria, Funções",Trigonometria
+22721,"Álgebra, Lógica Matemática",Álgebra,Desigualdades e Otimização,Álgebra,Álgebra,Álgebra
+22781,Álgebra,Álgebra,Desigualdades e Otimização,Álgebra,"Álgebra, Aritmética",Álgebra
+22930,"Geometria Plana, Trigonometria",Geometria Plana,Geometria Plana,"Geometria Plana, Trigonometria","Trigonometria, Geometria Plana","Trigonometria, Geometria Plana"
+22992,Polinômios e Complexos,Polinômios e Complexos,Números Complexos,"Polinômios e Complexos, Álgebra","Polinômios e Complexos, Álgebra",Polinômios e Complexos
+23042,"Álgebra Linear, Funções",Cálculo 3,Funções Vetoriais,Álgebra Linear,Álgebra Linear,Álgebra Linear
+23165,"Funções, Polinômios e Complexos",Cálculo 3,Cálculo de Várias Variáveis,Cálculo,Cálculo,Cálculo

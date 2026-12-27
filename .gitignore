@@ -1,1 +1,15 @@
+#Dados brutos
 data/raw/
+data/processed/
+
+#Ambiente virtual
+venv/*
+.venv/*
+
+#Segredos
+
+.env
+
+#Python
+__pycache__/
+.ipynb_checkpoints/
