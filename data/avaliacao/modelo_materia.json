@@ -1,14 +1,23 @@
 {
-  "questoes_no_treino": 21249,
+  "questoes_no_treino": {
+    "lemmas": 21249,
+    "novas": 6521
+  },
   "validacao_cruzada": {
-    "acuracia": 0.793,
-    "f1_macro": 0.735,
+    "acuracia": 0.795,
+    "f1_macro": 0.725,
     "margem_segura": 0.4,
-    "questoes_com_margem_segura": 0.771,
-    "acuracia_com_margem_segura": 0.879
+    "questoes_com_margem_segura": 0.78,
+    "acuracia_com_margem_segura": 0.88
+  },
+  "novas_rotuladas": {
+    "total": 6619,
+    "entram_direto": 3555,
+    "na_prova_direto": "48 certas de 49",
+    "na_prova_conferir": "32 certas de 46"
   },
   "prova_130": {
-    "rótulos novos": {
+    "rótulos corrigidos": {
       "principal_certa": 108.0,
       "%": 83.1,
       "IC95_%": "76-89",
@@ -23,6 +32,66 @@
       "extras": 10.0,
       "extras_certas_%": 60.0,
       "f1_por_questao": 0.653
+    },
+    "rótulos corrigidos + novas": {
+      "principal_certa": 108.0,
+      "%": 83.1,
+      "IC95_%": "76-89",
+      "extras": 23.0,
+      "extras_certas_%": 43.5,
+      "f1_por_questao": 0.697
+    }
+  },
+  "prova_novas": {
+    "LLM": {
+      "principal_certa": 80.0,
+      "%": 84.2,
+      "IC95_%": "76-90",
+      "extras": 18.0,
+      "extras_certas_%": 38.9,
+      "f1_por_questao": 0.764
+    },
+    "modelo só com LemmaS": {
+      "principal_certa": 57.0,
+      "%": 60.0,
+      "IC95_%": "50-69",
+      "extras": 21.0,
+      "extras_certas_%": 42.9,
+      "f1_por_questao": 0.562
+    },
+    "modelo com LemmaS + novas": {
+      "principal_certa": 77.0,
+      "%": 81.1,
+      "IC95_%": "72-88",
+      "extras": 19.0,
+      "extras_certas_%": 42.1,
+      "f1_por_questao": 0.732
+    }
+  },
+  "prova_novas_lote_2": {
+    "LLM": {
+      "principal_certa": 42.0,
+      "%": 84.0,
+      "IC95_%": "71-92",
+      "extras": 4.0,
+      "extras_certas_%": 0.0,
+      "f1_por_questao": 0.773
+    },
+    "modelo só com LemmaS": {
+      "principal_certa": 32.0,
+      "%": 64.0,
+      "IC95_%": "50-76",
+      "extras": 13.0,
+      "extras_certas_%": 46.2,
+      "f1_por_questao": 0.62
+    },
+    "modelo com LemmaS + novas": {
+      "principal_certa": 41.0,
+      "%": 82.0,
+      "IC95_%": "69-90",
+      "extras": 11.0,
+      "extras_certas_%": 36.4,
+      "f1_por_questao": 0.769
     }
   }
 }
