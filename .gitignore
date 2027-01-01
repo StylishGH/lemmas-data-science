@@ -1,6 +1,7 @@
 #Dados brutos
 data/raw/
 data/processed/
+models/
 
 #Ambiente virtual
 venv/*

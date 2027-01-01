@@ -1,0 +1,28 @@
+{
+  "questoes_no_treino": 21249,
+  "validacao_cruzada": {
+    "acuracia": 0.793,
+    "f1_macro": 0.735,
+    "margem_segura": 0.4,
+    "questoes_com_margem_segura": 0.771,
+    "acuracia_com_margem_segura": 0.879
+  },
+  "prova_130": {
+    "rótulos novos": {
+      "principal_certa": 108.0,
+      "%": 83.1,
+      "IC95_%": "76-89",
+      "extras": 18.0,
+      "extras_certas_%": 50.0,
+      "f1_por_questao": 0.699
+    },
+    "rótulos do banco": {
+      "principal_certa": 101.0,
+      "%": 77.7,
+      "IC95_%": "70-84",
+      "extras": 10.0,
+      "extras_certas_%": 60.0,
+      "f1_por_questao": 0.653
+    }
+  }
+}

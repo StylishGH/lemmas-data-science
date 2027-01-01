@@ -34,6 +34,13 @@ class Rotular(unittest.TestCase):
         self.assertEqual(rotular(COMB, [COMB], [COMB], topico=LOGICA), [LOGICA, COMB])
         self.assertEqual(rotular("Álgebra", [LOGICA], [LOGICA], ajuste=LOGICA), [LOGICA])
 
+    def test_estatistica_e_financeira_vem_do_topico_sem_aritmetica_de_sobra(self):
+        self.assertEqual(rotular(COMB, ["Aritmética"], ["Aritmética"], topico="Estatística"), ["Estatística"])
+        self.assertEqual(
+            rotular("Aritmética", ["Aritmética", "Funções"], ["Aritmética", "Funções"], topico="Matemática Financeira"),
+            ["Matemática Financeira", "Funções"],
+        )
+
     def test_ajuste_manual_vence_o_topico(self):
         self.assertEqual(rotular("Aritmética", [LOGICA], [], topico=LOGICA, ajuste="Geometria Espacial"), ["Geometria Espacial"])
 

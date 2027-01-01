@@ -19,7 +19,18 @@ AJUSTES = RAIZ / "data" / "ajustes_rotulos.csv"
 SAIDA = RAIZ / "data" / "processed" / "questoes_rotuladas.csv"
 
 LOGICA = "Lógica Matemática"
-TOPICOS_DE_LOGICA = {"Lógica Matemática", "Lógica", "Teoria dos Conjuntos"}
+ESTATISTICA = "Estatística"
+FINANCEIRA = "Matemática Financeira"
+
+# Matérias que o banco guardava só no tópico, dentro de Probabilidade e Combinatória ou outra
+MATERIA_DO_TOPICO = {
+    "Lógica Matemática": LOGICA,
+    "Lógica": LOGICA,
+    "Teoria dos Conjuntos": LOGICA,
+    "Estatística": ESTATISTICA,
+    "Medidas de Tendência Central": ESTATISTICA,
+    "Matemática Financeira": FINANCEIRA,
+}
 
 # O banco e a auditoria usam nomes diferentes para a mesma matéria
 UNIFY_MAP = {
@@ -47,19 +58,17 @@ def escolher_principal(banco, v1):
 
 def rotular(banco, v1, v2, topico="", ajuste=None):
     """Devolve a lista final de matérias, com a principal na frente."""
-    e_logica = ajuste == LOGICA or (ajuste is None and topico in TOPICOS_DE_LOGICA)
-
-    if ajuste:
-        principal = ajuste
-    elif e_logica:
-        principal = LOGICA
-    else:
+    principal = ajuste or MATERIA_DO_TOPICO.get(topico)
+    if principal is None:
         principal = escolher_principal(banco, v1)
         if principal == LOGICA:  # o Qwen usa Lógica para tudo que "exige raciocínio"
             principal = banco
 
     # Matéria extra só entra se as duas rodadas citaram
-    extras = [m for m in v1 if m in v2 and m != principal and (m != LOGICA or e_logica)]
+    extras = [m for m in v1 if m in v2 and m not in (principal, LOGICA)]
+    if principal in (ESTATISTICA, FINANCEIRA):
+        # as duas não estavam na lista do Qwen, que marcava Aritmética no lugar
+        extras = [m for m in extras if m != "Aritmética"]
     return [principal, *extras]
 
 
