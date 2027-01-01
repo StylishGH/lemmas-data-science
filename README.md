@@ -4,7 +4,7 @@
 
 O [LemmaS](https://lemmas.com.br) é minha plataforma de estudo de matemática, com mais de 21 mil questões. Este repositório conta, etapa por etapa, como vou refazer a classificação dessas questões e medir se ela funciona.
 
-> **Situação:** diagnóstico inicial feito, objetivos 0 e 1 em andamento. Os primeiros resultados estão em [Os rótulos de matéria](#os-rótulos-de-matéria) e [O modelo de matéria](#o-modelo-de-matéria). As metas da tabela ainda não são resultados.
+> **Situação:** diagnóstico inicial feito, objetivos 0 e 1 em andamento. Os primeiros resultados estão em [Os rótulos de matéria](#os-rótulos-de-matéria), [O modelo de matéria](#o-modelo-de-matéria) e [As questões novas](#as-questões-novas). As metas da tabela ainda não são resultados.
 
 ## O problema
 
@@ -121,7 +121,29 @@ Com os rótulos corrigidos, treinei um modelo que lê só o enunciado e roda sem
 
 **Cuidado ao ler esses números:** a regra dos rótulos foi escolhida nas mesmas 130 questões, então os 83% também podem estar otimistas. E a validação cruzada compara com rótulos que ainda têm erro. Estatística (0,73) e Matemática Financeira (0,83) têm poucas questões, achadas em parte por palavras-chave, então a nota delas deve cair em questões novas. Nenhuma das 130 é dessas duas matérias.
 
-**A seguir:** rotular às cegas questões que nem a regra nem o modelo viram, e atacar as três matérias mais fracas.
+## As questões novas
+
+*Objetivo 1, terceira parte, e o começo do objetivo 8.*
+
+Para o banco crescer, busquei questões de matemática em um [dataset público de provas](https://huggingface.co/datasets/bsvaz/banco-de-questoes). Depois de tirar repetidas, capas de prova e questões que já vinham resolvidas, sobraram 6.619.
+
+**1. O modelo caiu em questões novas.** Sorteei 100 e rotulei à mão. Cinco não davam para classificar. Nas outras 95, o modelo treinado só com o LemmaS acertou 60%, bem menos que os 83% da prova anterior. São outras bancas, e o texto vem de PDF.
+
+**2. A LLM ensinou o modelo.** O Qwen classificou todas as novas por cerca de US$ 1,42. Depois treinei o modelo de novo com esses rótulos, sem nenhuma das 100 sorteadas:
+
+| Nas 95 questões novas | Principal certa | Intervalo de 95% |
+| --- | ---: | :-: |
+| Modelo só com LemmaS | 60% | 50 a 69% |
+| **Modelo com LemmaS + novas** | **81%** | 72 a 88% |
+| Qwen | 84% | 76 a 90% |
+
+Nas 130 questões do LemmaS ficou igual, 83%. Na validação cruzada, o F1 macro caiu um pouco, de 0,74 para 0,73.
+
+**3. Nem toda questão precisa de revisão.** Quando o Qwen e o modelo concordam e o modelo tem folga, a matéria estava certa em 48 de 49. Quando não, em 32 de 46. Com essa regra, 3.555 das 6.619 (54%) dispensam a revisão da matéria. Para decidir isso, cada questão é avaliada por um modelo que não aprendeu com ela.
+
+**Cuidado ao ler esses números:** as 95 foram rotuladas em dois sorteios. O primeiro ajudou a escolher como treinar. No segundo, que só confirmou, o modelo foi de 64% para 82%, em 50 questões. E 48 de 49 ainda é pouco para garantir menos de 5% de erro.
+
+**A seguir:** decidir o que fazer com as que precisam de revisão e atacar as matérias mais fracas.
 
 ## Como vou medir
 
@@ -142,10 +164,10 @@ A pasta [`anteriores/`](anteriores) guarda um piloto de similaridade com 62 ques
 | [`bi/`](bi) | Painel Power BI da fase 1, em imagem e PDF |
 | [`anteriores/`](anteriores) | Dados e mapas de calor do piloto |
 | [`notebooks/`](notebooks) | A história em ordem: [base](notebooks/01-eda.ipynb), [auditoria](notebooks/02-ael.ipynb), [Qwen](notebooks/03-llm-colab.ipynb) e [Gemma](notebooks/04-llm-gemma-colab.ipynb) |
-| [`src/`](src) | Rótulos, treino do modelo, classificação de questões novas e carga no PostgreSQL |
+| [`src/`](src) | Rótulos, treino do modelo, classificação e importação de questões novas, carga no PostgreSQL |
 | [`sql/`](sql) | Consultas da fase 1 |
-| [`tests/`](tests) | Testes da regra dos rótulos e do modelo |
-| [`data/`](data) | Rótulos das 130 questões, ajustes feitos à mão e explicação dos dados |
+| [`tests/`](tests) | Testes da regra dos rótulos, do modelo, do treino e da importação |
+| [`data/`](data) | Rótulos feitos à mão, ajustes feitos à mão e explicação dos dados |
 
 O código e os resultados entram conforme cada objetivo avança. Enunciados e soluções não são publicados aqui.
 
@@ -157,6 +179,9 @@ python src/avaliar_rotulos.py          # refaz a tabela com o que está no repos
 python -m unittest discover -s tests
 python src/juntar_rotulos.py           # precisa dos dados locais em data/raw
 python src/treinar.py                  # treina, mede e salva o modelo
+python src/importar_questoes.py texto.parquet                                      # acha as questões novas
+python src/classificar_openrouter.py data/processed/novas_para_llm.csv data/processed/llm_novas.csv   # pago, usa a chave do .env
+python src/treinar.py                  # treina de novo, agora com as novas
 python src/classificar.py novas.csv classificadas.csv
 ```
 
